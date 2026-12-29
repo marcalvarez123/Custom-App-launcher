@@ -1,0 +1,4 @@
+SDL3-3.4.22-*/
+*.exe
+*.dll
+apps.txt
